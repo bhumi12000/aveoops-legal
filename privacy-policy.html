@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AveoOps Privacy Policy</title>
+<meta name="description" content="What data the AveoOps app handles, where that data is kept and who can see it.">
+<style>
+:root{--bg:#fff;--ink:#17202b;--muted:#566273;--line:#dfe4ea;--soft:#f5f7f9;--accent:#17548f;color-scheme:light dark}
+@media screen and (prefers-color-scheme:dark){:root{--bg:#11161c;--ink:#e4e9ee;--muted:#a0acb9;--line:#2c3640;--soft:#19212a;--accent:#8cc0f2}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:1rem;top:-5rem;background:var(--bg);padding:.6rem 1rem;z-index:1}
+.skip:focus{top:1rem}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
+.site-header{border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem 2rem;padding-top:1rem;padding-bottom:1rem}
+.brand{color:var(--ink);font-weight:650;text-decoration:none}
+.site-nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.site-nav a{padding:.4rem 0;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;font-size:.975rem}
+.site-nav a:hover{color:var(--ink)}
+.site-nav a[aria-current]{color:var(--ink);border-color:var(--accent)}
+h1,h2,h3,h4{line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(2rem,1.5rem + 2.2vw,2.875rem);font-weight:680;letter-spacing:-.025em;line-height:1.12;margin:0 0 1.75rem}
+h2{font-size:1.5rem;font-weight:650;letter-spacing:-.012em;margin:3rem 0 .9rem}
+h3{font-size:1.1875rem;font-weight:650;margin:2.25rem 0 .7rem}
+h4{font-size:1.0625rem;font-weight:650;margin:1.9rem 0 .6rem}
+p,ul,ol{margin:0 0 1.15rem}
+ul,ol{padding-left:1.4rem}
+li{margin:.45rem 0;padding-left:.2rem}
+li::marker{color:var(--muted)}
+.layout{padding-top:clamp(2.5rem,6vw,4.5rem);padding-bottom:4rem}
+article{max-width:44rem}
+.meta{margin:0 0 2rem;padding:1.1rem 0;border:solid var(--line);border-width:1px 0}
+.meta div{display:grid;grid-template-columns:8rem minmax(0,1fr);padding:.15rem 0}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0;padding:0}
+.toc a{display:block;padding:.3rem 0;color:var(--muted);text-decoration:none;font-size:.9rem;line-height:1.45}
+.toc a:hover{color:var(--accent);text-decoration:underline}
+.toc-title{margin:0 0 .5rem;font-size:.9rem;font-weight:650}
+.toc-side{display:none}
+.toc-top{margin:0 0 2.5rem}
+.toc-top summary{cursor:pointer;font-weight:600;padding:.4rem 0}
+.toc-top a{padding:.45rem 0;font-size:1rem}
+@media (min-width:62rem){
+.layout{display:grid;grid-template-columns:14rem minmax(0,44rem);gap:5rem}
+.toc-side{display:block;position:sticky;top:1.5rem;align-self:start;max-height:calc(100vh - 3rem);overflow-y:auto}
+.toc-top{display:none}}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0 1.75rem;font-size:.95rem;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:.75rem 1rem .75rem 0;border-bottom:1px solid var(--line)}
+th{font-weight:650;border-bottom:2px solid var(--line)}
+th:last-child,td:last-child{padding-right:0}
+td:first-child{width:34%}
+table.c3{table-layout:fixed}
+table.c3 th:first-child{width:22%}
+table.c3 th:nth-child(2){width:34%}
+@media (max-width:40rem){
+table,tbody,tr,td{display:block}
+table{border-top:1px solid var(--line)}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+tr{padding:.9rem 0;border-bottom:1px solid var(--line)}
+td,td:first-child,table.c3 td:first-child{width:auto;padding:.25rem 0;border:0}
+td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.85rem}}
+.next{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.site-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.925rem}
+.site-footer .wrap{padding-top:1.75rem;padding-bottom:2.5rem}
+.site-footer p{margin:0 0 .3rem}
+.home{max-width:44rem;padding-top:clamp(3rem,9vw,6.5rem);padding-bottom:clamp(3rem,9vw,6.5rem)}
+.lead{font-size:1.1875rem;color:var(--muted);margin-bottom:2.75rem}
+.docs{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.docs li{margin:0;padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.docs h2{margin:0 0 .35rem;font-size:1.375rem}
+.docs p{margin:0;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.site-nav,.toc,.next,.skip{display:none!important}.layout{display:block;padding-top:1rem}article{max-width:none}body{font-size:11pt}h2,h3,h4{break-after:avoid}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">AveoOps Legal</a>
+<nav class="site-nav" aria-label="Legal documents">
+<a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+<a href="terms-of-service.html">Terms of Service</a>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap layout">
+<nav class="toc toc-side" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#who-is-responsible-for-what">Who is responsible for what</a></li>
+<li><a href="#data-aveoops-reads">Data AveoOps reads</a></li>
+<li><a href="#data-aveoops-stores">Data AveoOps stores</a></li>
+<li><a href="#email-addresses">Email addresses</a></li>
+<li><a href="#logs">Logs</a></li>
+<li><a href="#analytics-and-tracking">Analytics and tracking</a></li>
+<li><a href="#who-can-see-the-data">Who can see the data</a></li>
+<li><a href="#where-the-data-is-kept">Where the data is kept</a></li>
+<li><a href="#how-long-data-is-kept">How long data is kept</a></li>
+<li><a href="#closed-accounts">Closed accounts</a></li>
+<li><a href="#access-correction-and-deletion">Access, correction and deletion</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#sensitive-information">Sensitive information</a></li>
+<li><a href="#if-you-contact-us">If you contact us</a></li>
+<li><a href="#changes-to-this-policy">Changes to this policy</a></li>
+<li><a href="#contact">Contact</a></li>
+</ol>
+</nav>
+<div>
+<article>
+<h1>AveoOps Privacy Policy</h1>
+<dl class="meta">
+<div><dt>Effective date:</dt><dd>[EFFECTIVE DATE]</dd></div>
+<div><dt>Developer:</dt><dd>Bhumi Sahani, an individual developer ("we", "us")</dd></div>
+<div><dt>Contact:</dt><dd>[SUPPORT EMAIL]</dd></div>
+</dl>
+<nav class="toc toc-top" aria-label="On this page">
+<details>
+<summary>On this page</summary>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#who-is-responsible-for-what">Who is responsible for what</a></li>
+<li><a href="#data-aveoops-reads">Data AveoOps reads</a></li>
+<li><a href="#data-aveoops-stores">Data AveoOps stores</a></li>
+<li><a href="#email-addresses">Email addresses</a></li>
+<li><a href="#logs">Logs</a></li>
+<li><a href="#analytics-and-tracking">Analytics and tracking</a></li>
+<li><a href="#who-can-see-the-data">Who can see the data</a></li>
+<li><a href="#where-the-data-is-kept">Where the data is kept</a></li>
+<li><a href="#how-long-data-is-kept">How long data is kept</a></li>
+<li><a href="#closed-accounts">Closed accounts</a></li>
+<li><a href="#access-correction-and-deletion">Access, correction and deletion</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#sensitive-information">Sensitive information</a></li>
+<li><a href="#if-you-contact-us">If you contact us</a></li>
+<li><a href="#changes-to-this-policy">Changes to this policy</a></li>
+<li><a href="#contact">Contact</a></li>
+</ol>
+</details>
+</nav>
+<p>This policy explains what data the AveoOps app handles, where that data is kept and who can see it.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>AveoOps runs on Atlassian Forge. The app has no servers or databases of its own and sends no data to us. Data reaches an outside AI tool only if your administrator and a user connect one (see "Who can see the data").</li>
+<li>It <strong>stores the Atlassian account IDs</strong> of people who start tasks, complete tasks or report delays. This record is kept on the work items in your own Jira site.</li>
+<li>It does not store their names. Names are read from Jira when a page or answer needs them.</li>
+<li>It does not store email addresses.</li>
+<li>When Atlassian tells AveoOps that an account is closed, AveoOps removes that account ID from its task records.</li>
+<li>It contains no analytics, advertising or tracking.</li>
+<li>Most of its data stays in your Jira site until your organization deletes it, even if you uninstall AveoOps.</li>
+</ul>
+<h2 id="who-is-responsible-for-what">Who is responsible for what</h2>
+<p><strong>AveoOps is an independent project.</strong> It is not made, endorsed or supported by Atlassian.</p>
+<ul>
+<li><strong>Your organization</strong> owns its Jira site. It decides who can use AveoOps, what is recorded, and when work items are deleted.</li>
+<li><strong>We</strong> decide how the AveoOps code uses and stores data, as described in this policy.</li>
+<li><strong>Atlassian</strong> provides Jira, Assets, Rovo, the Teamwork Graph and the Forge platform on which AveoOps runs. Its handling of your data is covered by your organization's agreement with Atlassian and the <a href="https://www.atlassian.com/legal/privacy-policy">Atlassian Privacy Policy</a>, not by this policy.</li>
+</ul>
+<h2 id="data-aveoops-reads">Data AveoOps reads</h2>
+<p>AveoOps reads this data from Atlassian when it needs it:</p>
+<table class="c2" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">Why</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Data">Work items in the TURN Jira project: summaries, statuses, reporters, flags, links and recent comments</td><td role="cell" data-label="Why">To show flights, forecast departures and avoid posting a comment twice</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Your account ID</td><td role="cell" data-label="Why">To record who started, completed or delayed a task</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Display names of the people in those records</td><td role="cell" data-label="Why">To show who did what. Names are read each time, with your permissions, and not saved</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Your permissions in the TURN project</td><td role="cell" data-label="Why">To check that you may do what you asked</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Aircraft records in Assets: registration, type and operator</td><td role="cell" data-label="Why">To set up a flight</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Jira settings, such as work item types and link types</td><td role="cell" data-label="Why">To check that the site is set up correctly</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Teams, team members and their assigned work</td><td role="cell" data-label="Why">For "Who can help?" only (see below)</td></tr>
+</tbody>
+</table>
+<p>Jira's replies can contain profile details that AveoOps does not need, such as an email address. See "Email addresses" below.</p>
+<p>When someone uses a page, panel or agent action, AveoOps mostly reads data with that person's own permissions. Background work has no user present, so it runs as the app, with the access your site gives to the app. The escalation engine, which creates escalations and flags, also runs as the app.</p>
+<h3 id="who-can-help-and-the-teamwork-graph">"Who can help?" and the Teamwork Graph</h3>
+<p>When someone asks who could help with a late flight, AveoOps reads the following as that person, so they only get information they are allowed to see:</p>
+<ul>
+<li>the members of the team your administrator chose: account ID and name;</li>
+<li>the work items assigned to those members: key, type and status. This can include work from other projects;</li>
+<li>from Jira, the people who can be assigned the delayed task.</li>
+</ul>
+<p>AveoOps counts each person's open work and suggests up to three people. It shows their names and the counts. It does not know who is on shift or available.</p>
+<p><strong>These names, work items and counts are not stored by AveoOps.</strong> Only the ID and name of the chosen team are saved. If the question was asked in Rovo, the answer is also part of that Rovo conversation, which Atlassian handles.</p>
+<p>A check on the System status page tests the same connection with the permissions of the person who runs it. It reads only the IDs of their teams and of the members of one team, and the status of work items assigned to up to ten teammates and to that person. It does not ask for names. The page shows totals only: how many teams, team members and open work items were found. It shows no names, account IDs or numbers for one teammate, and stores none of this data.</p>
+<h2 id="data-aveoops-stores">Data AveoOps stores</h2>
+<h3 id="in-your-jira-site">In your Jira site</h3>
+<p>This data is kept in work items, comments and hidden "issue properties" on the work items:</p>
+<table class="c3" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Where</th><th role="columnheader" scope="col">What is stored</th><th role="columnheader" scope="col">Personal data</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Where">Turnaround</td><td role="cell" data-label="What is stored">Flight, stand, times, aircraft details, list of tasks</td><td role="cell" data-label="Personal data">Jira itself records who created it, as for any work item</td></tr>
+<tr role="row"><td role="cell" data-label="Where">Turnaround Task</td><td role="cell" data-label="What is stored">Plan, actual times, delay reports and a log of recent actions</td><td role="cell" data-label="Personal data"><strong>Account ID</strong> of people who started, completed or delayed the task, or confirmed starting it out of order. Delay notes, which can contain anything the writer typed</td></tr>
+<tr role="row"><td role="cell" data-label="Where">Comments</td><td role="cell" data-label="What is stored">Delay reports and escalation updates</td><td role="cell" data-label="Personal data">A delay report mentions the person who reported it, using their account ID, and includes their note. Jira shows the author of every comment. Escalation updates include the note but not who reported it</td></tr>
+<tr role="row"><td role="cell" data-label="Where">Delay Escalation</td><td role="cell" data-label="What is stored">The delay, its cause and related times</td><td role="cell" data-label="Personal data">The note, if a delay report caused it, but not who reported it. It is assigned to the person who reported the Turnaround work item</td></tr>
+</tbody>
+</table>
+<p>AveoOps keeps at most 20 delay reports and the 50 most recent actions on each task.</p>
+<h4 id="records-made-by-older-versions">Records made by older versions</h4>
+<p>Earlier versions of AveoOps also stored display names in task records, escalations and comments, and the account ID of the person who created a turnaround. The current version removes them automatically. AveoOps only changes its own records, its own comments and the cause line in its own escalations. A copy of an old name can remain in:</p>
+<ul>
+<li>Jira's change history and any backups or exports your organization made;</li>
+<li>delay comments posted by users through older versions. AveoOps does not edit comments written in a person's name;</li>
+<li>an email notification that was already sent.</li>
+</ul>
+<h3 id="in-forge-storage-hosted-by-atlassian">In Forge storage, hosted by Atlassian</h3>
+<table class="c2" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What is stored</th><th role="columnheader" scope="col">Personal data</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="What is stored">Latest forecast for each flight, including task and team names</td><td role="cell" data-label="Personal data">None intended</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">Escalation status and processing records</td><td role="cell" data-label="Personal data">None intended</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">Markers showing that a flight has changed or is being processed</td><td role="cell" data-label="Personal data">None</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">Site settings used by the app</td><td role="cell" data-label="Personal data">The account ID of the app itself, not of a person</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">Reporting records (see "Closed accounts" below)</td><td role="cell" data-label="Personal data"><strong>Account ID</strong>, the date it was reported to Atlassian, and whether the account is closed</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">Position and counts of the privacy scan</td><td role="cell" data-label="Personal data">None</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">The team chosen for "Who can help?"</td><td role="cell" data-label="Personal data">Team name and ID</td></tr>
+<tr role="row"><td role="cell" data-label="What is stored">The last run of each background function</td><td role="cell" data-label="Personal data">For the Rovo readiness check: only the time of the last run, not who asked or what they asked. For the Assets test: short extracts of Assets replies, such as aircraft details</td></tr>
+</tbody>
+</table>
+<p>Only the latest background run is kept. Anyone who can open AveoOps can see these run details on its System status page.</p>
+<h2 id="email-addresses">Email addresses</h2>
+<p>AveoOps does not ask for, use or store email addresses.</p>
+<p>Jira's reply about a user can include an email address, depending on that person's profile settings. AveoOps ignores it: it is not shown, saved or sent to your browser.</p>
+<p>If you email us for support, we receive your email address. See "If you contact us" below.</p>
+<h2 id="logs">Logs</h2>
+<p>AveoOps writes technical messages to Forge logs, which Atlassian hosts. They contain work item keys, the results of background runs, counts from the privacy scan and error details. AveoOps does not deliberately log names, email addresses or delay notes. An error message from Jira or the Teamwork Graph could still contain some site data.</p>
+<p>We can see these logs to fix problems. Atlassian's documentation says that logs are available for the <a href="https://developer.atlassian.com/platform/forge/view-app-logs/">past 30 days</a>, and that customers may be able to <a href="https://developer.atlassian.com/platform/forge/access-app-logs/">turn off log access</a> in Atlassian Administration.</p>
+<h2 id="analytics-and-tracking">Analytics and tracking</h2>
+<p>AveoOps contains no analytics, advertising or tracking tools. The app sets no cookies and saves nothing in your browser.</p>
+<p>Atlassian separately collects operational information about Forge apps, such as installations, usage and errors, and shows some of it to app developers.</p>
+<h2 id="who-can-see-the-data">Who can see the data</h2>
+<ul>
+<li><strong>People in your Jira site.</strong> Account IDs, times and notes recorded by AveoOps can be seen by people with access to the related work items. Issue properties do not appear on normal Jira screens, but people and apps with access to the work item may be able to read them through Jira's API.</li>
+<li><strong>Atlassian,</strong> as the host of Jira and Forge. AveoOps also reports stored account IDs to Atlassian (see "Closed accounts").</li>
+<li><strong>Rovo.</strong> When you ask the Ramp Controller agent a question, Atlassian's Rovo processes the question and AveoOps' answer. Answers can include names and delay notes.</li>
+<li><strong>Other AI tools, only if your administrator allows it.</strong> AveoOps offers four read-only actions to tools that use the Model Context Protocol (MCP). If your administrator turns on external access and a user connects such a tool, the answers go to that tool. They include flight and task details, times, delay reasons and work item keys. They leave out who reported a delay, their note and account IDs. Details that your users type as flight information are passed on as entered. The tool's provider may process this data outside Atlassian under its own terms. AveoOps does not turn this on.</li>
+<li><strong>Us.</strong> The app sends us no data. We can see the logs and operational information described above, and anything you choose to send us.</li>
+</ul>
+<p>We do not sell data or share it with advertisers.</p>
+<h2 id="where-the-data-is-kept">Where the data is kept</h2>
+<p>The app keeps its data in your Jira site and in Forge storage, both hosted by Atlassian. The country depends on where Atlassian hosts your Jira site. Atlassian says that Forge storage is <a href="https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/">held in the same location as the host Atlassian app</a>, and lists the <a href="https://developer.atlassian.com/platform/forge/data-residency/">supported locations</a>. Your administrator can tell you your site's location.</p>
+<p>AveoOps itself stores no data outside Atlassian. Data can leave Atlassian through the AI tools described above, or if you send it to us.</p>
+<h2 id="how-long-data-is-kept">How long data is kept</h2>
+<table class="c2" role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">Kept until</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Data">Work items, comments and issue properties</td><td role="cell" data-label="Kept until">Your organization deletes them in Jira. <strong>Uninstalling AveoOps does not remove them</strong></td></tr>
+<tr role="row"><td role="cell" data-label="Data">Account IDs in task records</td><td role="cell" data-label="Kept until">The account is closed (see below), or the work item is deleted</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Reporting records</td><td role="cell" data-label="Kept until">Set to expire after 7 days</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Forecasts, escalation records and the chosen team in Forge storage</td><td role="cell" data-label="Kept until">Replaced by newer data, or the app is uninstalled. Deleting a work item does <strong>not</strong> delete its records here</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Background run details</td><td role="cell" data-label="Kept until">Replaced by the next run, or the app is uninstalled</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Short-lived processing markers</td><td role="cell" data-label="Kept until">Set to expire after 30 seconds to 5 minutes, or removed when processing ends</td></tr>
+<tr role="row"><td role="cell" data-label="Data">Forge logs</td><td role="cell" data-label="Kept until">See "Logs" above</td></tr>
+</tbody>
+</table>
+<p>After an uninstall, Atlassian keeps Forge storage for a limited period before deleting it. Its documentation currently describes a <a href="https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/">28-day period</a>.</p>
+<h2 id="closed-accounts">Closed accounts</h2>
+<p>Atlassian asks apps that store personal data to report which accounts they hold data about. AveoOps does this automatically:</p>
+<ol>
+<li>About once a day, it goes through its task records and collects the account IDs in them.</li>
+<li>It reports each account ID to Atlassian about once every 7 days, with the date of its oldest record. Nothing else is sent.</li>
+<li>If Atlassian answers that an account is closed, AveoOps removes that account ID from its task records. What was done and when stays, without who did it.</li>
+</ol>
+<p>This usually happens within about eight days of the account being closed. It takes longer if a task had activity in the last 12 hours, or if Jira or the reporting service is not available. It does not run after AveoOps is uninstalled.</p>
+<p>It does not change delay notes, mentions in comments, or Jira's own records, such as a work item's reporter, assignee and history. Atlassian and your administrator control those.</p>
+<h2 id="access-correction-and-deletion">Access, correction and deletion</h2>
+<p>Most data recorded by AveoOps is in your organization's Jira site, so <strong>ask your Jira administrator first</strong>. They can view, correct or delete work items and comments.</p>
+<p>Please note these current limits:</p>
+<ul>
+<li>AveoOps has no screen for exporting or deleting one person's data.</li>
+<li>Deleting a work item removes the records stored on it. Removing one person's account ID while their account is open requires an administrator to edit the AveoOps issue properties through Jira's API.</li>
+<li>AveoOps cannot find personal data that someone typed into a note. An administrator needs to edit or delete it.</li>
+</ul>
+<p>Contact us at [SUPPORT EMAIL] if you need help. We cannot open your Jira site ourselves, so we may need to work with your administrator. You may have other rights under the law where you live.</p>
+<h2 id="security">Security</h2>
+<p>AveoOps relies on Atlassian for hosting, sign-in and storage security. It checks the user's Jira permissions before recording task updates. No system is completely secure. AveoOps has not had an independent security audit and holds no security or privacy certification.</p>
+<h2 id="sensitive-information">Sensitive information</h2>
+<p>Do not put sensitive personal information, such as health details, passenger data or passwords, in delay notes, flight details or questions to the agent. Notes are copied into comments and escalations, and are not removed when an account is closed.</p>
+<h2 id="if-you-contact-us">If you contact us</h2>
+<p>We use your email address and message only to answer you and fix problems. They are handled by our email provider, outside AveoOps and Atlassian. We keep them only for as long as we need them for that purpose.</p>
+<h2 id="changes-to-this-policy">Changes to this policy</h2>
+<p>We will update this page when AveoOps changes how it handles data, and change the effective date above.</p>
+<h2 id="contact">Contact</h2>
+<p>Bhumi Sahani<br>
+[SUPPORT EMAIL]</p>
+</article>
+<p class="next">Read next: <a href="terms-of-service.html">Terms of Service</a></p>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>AveoOps is developed by Bhumi Sahani, Independent Developer.</p>
+<p>It is not made, endorsed or supported by Atlassian.</p>
+</div>
+</footer>
+</body>
+</html>
